@@ -2,7 +2,7 @@
 
 An HCI class project by **Git Girls** (Akshiya Vaibhavi Saravanan, Deeksha Manjunatha Bankapur, Aarya Prashant Patil), Northeastern University.
 
-**Live demo:** https://aaryapatil113.github.io/Frustration/
+**Live demo:** https://akshiya-vaibhavi31.github.io/stress-aware-interface/
 
 Three study tasks, each in two versions:
 
